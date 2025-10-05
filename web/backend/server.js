@@ -1,1 +1,1 @@
-console.log("Server started via CLI");
+console.log("Backend ready");
